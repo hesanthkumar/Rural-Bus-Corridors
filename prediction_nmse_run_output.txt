@@ -1,0 +1,8 @@
+LOS 100 dB   20 km/h  outdated -10.84  Kalman -20.35
+LOS 100 dB   40 km/h  outdated  -4.83  Kalman -16.71
+LOS 100 dB   60 km/h  outdated  -1.60  Kalman -12.77
+LOS 100 dB   80 km/h  outdated   0.44  Kalman  -9.16
+NLOS 115 dB   20 km/h  outdated  -8.45  Kalman -10.68
+NLOS 115 dB   40 km/h  outdated  -4.44  Kalman  -8.48
+NLOS 115 dB   60 km/h  outdated  -1.53  Kalman  -5.90
+NLOS 115 dB   80 km/h  outdated   0.42  Kalman  -4.00

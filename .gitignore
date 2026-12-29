@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+bus_mimo_final/
+.DS_Store

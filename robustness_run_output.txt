@@ -1,0 +1,33 @@
+=== A. Baseline using GPS distance only (no pilot path-loss measurement), 40 km/h ===
+                            GPS-distance (Kalman)   1.36 +/-0.00  outage   3.30 +/- 0.90  worst  11.20
+                            Proposed (Kalman)       1.38 +/-0.01  outage   1.65 +/- 0.15  worst   2.82
+
+=== B. Path-loss measurement error (dB) ===
+error 0 dB                  Proposed (Kalman)       1.38 +/-0.01  outage   1.58 +/- 0.14  worst   2.73
+error 2 dB                  Proposed (Kalman)       1.38 +/-0.01  outage   1.65 +/- 0.15  worst   2.82
+error 4 dB                  Proposed (Kalman)       1.39 +/-0.01  outage   1.66 +/- 0.15  worst   2.83
+error 6 dB                  Proposed (Kalman)       1.40 +/-0.01  outage   1.66 +/- 0.16  worst   2.88
+
+=== C. Arrival-estimate error sigma (s) ===
+sigma 15 s                  Proposed (Kalman)       1.07 +/-0.01  outage   0.86 +/- 0.15  worst   2.03
+sigma 15 s                  Fixed 64                1.71 +/-0.00  outage   0.58 +/- 0.12  worst   1.76
+sigma 45 s                  Proposed (Kalman)       1.38 +/-0.01  outage   1.65 +/- 0.15  worst   2.82
+sigma 45 s                  Fixed 64                2.53 +/-0.00  outage   1.38 +/- 0.12  worst   2.54
+sigma 90 s                  Proposed (Kalman)       1.75 +/-0.01  outage   2.60 +/- 0.15  worst   3.74
+sigma 90 s                  Fixed 64                3.53 +/-0.00  outage   2.33 +/- 0.12  worst   3.49
+sigma 180 s                 Proposed (Kalman)       2.12 +/-0.01  outage   2.65 +/- 0.15  worst   3.79
+sigma 180 s                 Fixed 64                4.52 +/-0.00  outage  32.36 +/- 0.08  worst  33.15
+
+=== D. Power model (10 sites): energy saving of Proposed vs Fixed 64 ===
+ P_fix (W) P_chain (W)  Proposed kWh  Fixed64 kWh  Saving %
+        50           1          0.87         1.25      30.3
+        50           3          1.01         2.15      53.1
+        50           6          1.21         3.49      65.3
+       100           1          1.26         1.64      23.2
+       100           3          1.39         2.53      45.0
+       100           6          1.59         3.87      58.9
+       200           1          2.03         2.41      15.8
+       200           3          2.16         3.30      34.5
+       200           6          2.36         4.64      49.1
+
+FINISHED

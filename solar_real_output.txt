@@ -1,0 +1,33 @@
+Transcribed from the author's Colab screenshots (real NASA POWER hourly data, 2020, latitude 13.75, longitude 79.70).
+
+Download cell: 12 monthly downloads (8784 rows in total), maximum irradiance 1061.85 W/m2, saved to /content/solar.csv
+
+NASA POWER irradiance converted to PV power (panel 600 W, performance ratio 0.8); missing values: 0
+Solar file: 8784 hourly values, peak 510 W, 364 usable days, mean daily energy 2.46 kWh
+
+=== Real solar data, battery 3000 Wh, 40 km/h, 30 sites (start days spread over the year) ===
+Policy                   kWh/day        Outage %   Worst  Short h/day
+Fixed 8                     1.35     3.61 +/- 0.95   11.76         0.10
+Fixed 16                    1.52     2.95 +/- 1.15   16.12         0.19
+Fixed 32                    1.86     3.07 +/- 2.60   39.46         0.27
+Fixed 64                    2.53     5.18 +/- 4.19   57.77         0.95
+Proposed (Kalman)           1.38     1.80 +/- 0.32    5.79         0.10
+
+=== Real solar data, battery 1000 Wh, 40 km/h, 30 sites (start days spread over the year) ===
+Policy                   kWh/day        Outage %   Worst  Short h/day
+Fixed 8                     1.35     4.70 +/- 2.19   32.46         0.38
+Fixed 16                    1.52     4.43 +/- 2.82   42.03         0.60
+Fixed 32                    1.86     5.60 +/- 4.28   59.09         0.93
+Fixed 64                    2.53    12.87 +/- 6.10   76.59         2.45
+Proposed (Kalman)           1.38     2.96 +/- 2.13   32.45         0.41
+
+=== Outage (%) by season of the test days, battery 1000 Wh ===
+Period     sites  Proposed  Fixed 64  Prop. short h  F64 short h
+Jan-Feb        6      1.87      7.26           0.00         0.74
+Mar-Apr        5      1.60      2.78           0.00         0.23
+May-Jun        5      1.84      6.44           0.00         1.49
+Jul-Aug        5      1.42      9.69           0.00         1.54
+Sep-Oct        5      3.19     22.20           0.52         5.29
+Nov-Dec        4      9.37     34.26           2.41         6.59
+
+FINISHED
