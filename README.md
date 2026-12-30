@@ -4,7 +4,7 @@ Simulation results and figures that accompany the manuscript
 "Mobility- and Channel-Prediction-Aware Antenna Activation for Solar-Powered Massive MIMO Roadside Stations on Rural Bus Corridors"
 by Hesanth Kumar Athikesavan and S. G. Hymlin Rose.
 
-The simulation code is not published here. It is available from the authors on reasonable request.
+This repository contains the simulation code and results used in the paper.
 
 ## Contents
 
