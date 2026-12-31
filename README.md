@@ -55,3 +55,6 @@ Results were produced on Google Colab. A few worst-site values can differ by 0.0
 the paper reports the Colab values in `results/colab_outputs/`.
 
 NASA POWER data (https://power.larc.nasa.gov/) were used for the real-solar-data test; the downloaded file is not included.
+## Copyright
+© 2026 Hesanth Kumar A and S. G. Hymlin Rose. All rights reserved.
+No reuse or redistribution without written permission from the authors.
